@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>Moonquill</AssemblyName>
+    <RootNamespace>Moonquill</RootNamespace>
+    <Product>Moonquill</Product>
+    <AssemblyTitle>Moonquill</AssemblyTitle>
+    <Description>단축키 한 번으로 자주 쓰는 문구를 대신 써 주는 트레이 프로그램</Description>
+    <Version>1.0.0</Version>
+    <ApplicationIcon>Assets\Moonquill.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <!-- 단일 exe 배포 설정은 Properties\PublishProfiles\SingleExe.pubxml 참고 -->
+  <ItemGroup>
+    <None Remove="tools\**" />
+  </ItemGroup>
+
+</Project>
