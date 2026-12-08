@@ -36,6 +36,13 @@ internal sealed class TrayContext : ApplicationContext
             Padding = new Padding(0, Px(4), 0, 0),
             ImageScaling = ToolStripItemImageScaling.None,
         };
+        // 버전 줄: 아래 상태 줄과 글자 시작 위치를 맞추려고 빈 그림을 같은 크기로 넣는다.
+        var versionLabel = new ToolStripLabel($"버전 {AppInfo.Version}", new Bitmap(glyph, glyph))
+        {
+            Tag = "muted",
+            Font = Theme.UiFont(9f),
+            ImageScaling = ToolStripItemImageScaling.None,
+        };
         _statusLabel = new ToolStripLabel
         {
             Tag = "muted",
@@ -69,6 +76,7 @@ internal sealed class TrayContext : ApplicationContext
         _menu.Items.AddRange(new ToolStripItem[]
         {
             titleLabel,
+            versionLabel,
             _statusLabel,
             new ToolStripSeparator(),
             _toggleItem,
